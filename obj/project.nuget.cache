@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "x5wPKvhZaYQ=",
+  "success": true,
+  "projectFilePath": "/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/PaymentGenerator.csproj",
+  "expectedPackageFiles": [
+    "/home/mtlean/.nuget/packages/microsoft.netcore.app.runtime.win-x64/9.0.4/microsoft.netcore.app.runtime.win-x64.9.0.4.nupkg.sha512",
+    "/home/mtlean/.nuget/packages/microsoft.aspnetcore.app.runtime.win-x64/9.0.4/microsoft.aspnetcore.app.runtime.win-x64.9.0.4.nupkg.sha512",
+    "/home/mtlean/.nuget/packages/microsoft.netcore.app.host.win-x64/9.0.4/microsoft.netcore.app.host.win-x64.9.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

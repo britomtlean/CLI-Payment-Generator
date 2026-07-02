@@ -1,0 +1,14 @@
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/bin/Debug/net9.0/PaymentGenerator
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/bin/Debug/net9.0/PaymentGenerator.deps.json
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/bin/Debug/net9.0/PaymentGenerator.runtimeconfig.json
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/bin/Debug/net9.0/PaymentGenerator.dll
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/bin/Debug/net9.0/PaymentGenerator.pdb
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/obj/Debug/net9.0/PaymentGenerator.GeneratedMSBuildEditorConfig.editorconfig
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/obj/Debug/net9.0/PaymentGenerator.AssemblyInfoInputs.cache
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/obj/Debug/net9.0/PaymentGenerator.AssemblyInfo.cs
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/obj/Debug/net9.0/PaymentGenerator.csproj.CoreCompileInputs.cache
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/obj/Debug/net9.0/PaymentGenerator.dll
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/obj/Debug/net9.0/refint/PaymentGenerator.dll
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/obj/Debug/net9.0/PaymentGenerator.pdb
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/obj/Debug/net9.0/PaymentGenerator.genruntimeconfig.cache
+/home/mtlean/Documentos/Projects/2026/DOTNET/Console/CLI/PaymentCLI/obj/Debug/net9.0/ref/PaymentGenerator.dll
